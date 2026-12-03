@@ -22,26 +22,26 @@ const HOME_SCHEMA = {
   "@type": ["LegalService", "LocalBusiness"],
   "name": "Doğru Kanzlei",
   "alternateName": "Avukat Hasan Doğru",
-  "url": "https://hasandogru.de",
+  "url": "https://www.hasandogru.de",
   "logo": "https://www.hasandogru.de/logo.png",
   "image": "https://www.hasandogru.de/logo.png",
   "description": "Auf türkisches Recht spezialisierte Kanzlei in Mannheim. Beratung ausschließlich im türkischen Recht: Erbrecht, Familienrecht, Strafrecht, Immobilien und Aufenthalt in der Türkei.",
-  "areaServed": ["DE", "CH", "AT", "TR"],
-  "availableLanguage": ["Turkish", "German"],
+  "areaServed": ["DE", "AT", "CH", "NL", "FR", "GB", "US", "TR"],
+  "availableLanguage": ["Turkish", "German", "English"],
   "priceRange": "$$",
   "telephone": "+4917661221210",
   "email": "info@hasandogru.de",
   "address": {
     "@type": "PostalAddress",
-    "streetAddress": "R1 2-3",
+    "streetAddress": "R1 16",
     "addressLocality": "Mannheim",
     "postalCode": "68161",
     "addressCountry": "DE"
   },
   "geo": {
     "@type": "GeoCoordinates",
-    "latitude": 49.4875,
-    "longitude": 8.4660
+    "latitude": 49.4892,
+    "longitude": 8.4682
   },
   "openingHoursSpecification": [
     {
@@ -76,7 +76,7 @@ const PERSON_SCHEMA = {
     { "@type": "Organization", "name": "Rechtsanwaltskammer Karlsruhe" }
   ],
   "knowsLanguage": ["Turkish", "German", "English"],
-  "url": "https://hasandogru.de/de/ueber-uns",
+  "url": "https://www.hasandogru.de/de/ueber-uns",
   "image": "https://www.hasandogru.de/logo.png"
 };
 

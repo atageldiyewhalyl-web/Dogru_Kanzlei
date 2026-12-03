@@ -1,4 +1,5 @@
 import { useEffect } from 'react';
+import { TITLE_OVERRIDES } from '../data/titleOverrides';
 
 const SITE_URL = 'https://www.hasandogru.de';
 
@@ -55,8 +56,10 @@ export function useSEO(config: SEOConfig) {
   useEffect(() => {
     document.querySelectorAll('link[rel="canonical"], link[rel="alternate"][hreflang]').forEach((el) => el.remove());
 
-    // Title
-    document.title = config.title;
+    // Title (shortened override per path wins)
+    const overridePath = (config.canonical ? config.canonical.replace(/^https?:\/\/[^/]+/, '') : window.location.pathname).replace(/\/+$/, '') || '/';
+    const title = TITLE_OVERRIDES[overridePath] ?? config.title;
+    document.title = title;
 
     // Description
     setMetaTag('description', config.description, true);
@@ -73,7 +76,7 @@ export function useSEO(config: SEOConfig) {
     setLinkTag('canonical', canonicalUrl);
 
     // Open Graph
-    setMetaTag('og:title', config.ogTitle || config.title);
+    setMetaTag('og:title', TITLE_OVERRIDES[overridePath] ?? (config.ogTitle || config.title));
     setMetaTag('og:description', config.ogDescription || config.description);
     setMetaTag('og:url', canonicalUrl);
     setMetaTag('og:type', config.ogType || 'website');
@@ -122,7 +125,7 @@ export function useSEO(config: SEOConfig) {
 
     // Twitter Card
     setMetaTag('twitter:card', 'summary_large_image', true);
-    setMetaTag('twitter:title', config.title, true);
+    setMetaTag('twitter:title', title, true);
     setMetaTag('twitter:description', config.description, true);
     setMetaTag('twitter:image', finalOgImage, true);
 

@@ -281,7 +281,7 @@ export function Footer() {
                </div>
                <div style={{ display: "flex", alignItems: "flex-start", gap: 10, marginBottom: 14 }}>
                  <MapPin size={14} color="#8B6E2A" style={{ marginTop: 4 }} />
-                 <span>R1 2-3, 68161 Mannheim, Deutschland</span>
+                 <span>R1 16, 68161 Mannheim, {language === 'tr' ? 'Almanya' : language === 'en' ? 'Germany' : 'Deutschland'}</span>
                </div>
                <div style={{ display: "flex", alignItems: "flex-start", gap: 10 }}>
                  <MapPin size={14} color="#8B6E2A" style={{ marginTop: 4 }} />

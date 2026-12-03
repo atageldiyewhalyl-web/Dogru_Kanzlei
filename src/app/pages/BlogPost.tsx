@@ -4158,7 +4158,9 @@ export function BlogPost() {
       ...(hasEnglishAlternate ? [{ lang: 'en', href: `${SITE_URL}/en/blog/${post.slugEN}` }] : []),
     ] : undefined,
     exactHreflangs: Boolean(post?.exactHreflangs),
-    xDefault: isAvailable && post && hasGermanContent ? `${SITE_URL}/de/blog/${post.slugDE}` : undefined,
+    xDefault: isAvailable && post
+      ? (hasGermanContent ? `${SITE_URL}/de/blog/${post.slugDE}` : `${SITE_URL}/${language}/blog/${currentSlugForLanguage}`)
+      : undefined,
     article: isAvailable && post ? {
       publishedTime: `${currentPublishedAt}T00:00:00+00:00`,
       modifiedTime: `${currentModifiedAt}T00:00:00+00:00`,

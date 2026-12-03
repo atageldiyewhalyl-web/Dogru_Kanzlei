@@ -1700,11 +1700,11 @@ export function ServiceDetail() {
     "provider": {
       "@type": "LegalService",
       "name": "Doğru Kanzlei",
-      "url": "https://hasandogru.de"
+      "url": "https://www.hasandogru.de"
     },
-    "areaServed": ["DE", "CH", "AT", "TR"],
+    "areaServed": ["DE", "AT", "CH", "NL", "FR", "GB", "US", "TR"],
     "description": description,
-    "availableLanguage": ["Turkish", "German"]
+    "availableLanguage": ["Turkish", "German", "English"]
   };
 
   const faqItems = language === 'de' ? service.faqDE : language === 'tr' ? service.faqTR : (svc.faqEN ?? service.faqDE);

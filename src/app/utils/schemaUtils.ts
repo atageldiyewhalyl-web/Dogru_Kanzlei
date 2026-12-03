@@ -6,12 +6,12 @@ export const LEGAL_SERVICE_BASE = {
   "@type": ["LegalService", "LocalBusiness"],
   "name": "Doğru Kanzlei",
   "alternateName": "Avukat Hasan Doğru",
-  "url": "https://hasandogru.de",
+  "url": "https://www.hasandogru.de",
   "logo": "https://www.hasandogru.de/assets/logo-eRLlm_XN.avif",
   "priceRange": "$$",
   "telephone": "+4917661221210",
   "email": "info@hasandogru.de",
-  "areaServed": ["DE", "CH", "AT", "TR"],
+  "areaServed": ["DE", "AT", "CH", "NL", "FR", "GB", "US", "TR"],
   "availableLanguage": ["Turkish", "German", "English"],
 };
 

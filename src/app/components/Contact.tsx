@@ -8,16 +8,16 @@ export function Contact() {
   const offices = [
     {
       city: "Mannheim",
-      country: language === "tr" ? "Almanya" : "Deutschland",
-      address: "R1 2-3\n68161 Mannheim, Deutschland",
+      country: language === "tr" ? "Almanya" : language === "en" ? "Germany" : "Deutschland",
+      address: `R1 16\n68161 Mannheim, ${language === "tr" ? "Almanya" : language === "en" ? "Germany" : "Deutschland"}`,
       phone: "+4917661221210",
       emails: ["info@hasandogru.de"],
       hours: language === "tr" ? "Pzt–Cmt: 09:00 – 18:00" : "Mo–Sa: 09:00 – 18:00",
-      mapLink: "https://www.google.com/maps/search/?api=1&query=R1+2+3+68161+Mannheim+Deutschland",
+      mapLink: "https://www.google.com/maps/search/?api=1&query=R1+16+68161+Mannheim+Deutschland",
     },
     {
       city: "Ankara",
-      country: language === "tr" ? "Türkiye" : "Türkei",
+      country: language === "tr" ? "Türkiye" : language === "en" ? "Turkey" : "Türkei",
       address: "Aşağı Öveçler Mahallesi 1322 Cadde 45/9\nÇankaya / Ankara, Türkiye",
       phone: "+905332375918",
       emails: ["info@hasandogru.de"],
