@@ -398,7 +398,7 @@ Taşınmazın il, ilçe, mahalle, ada, parsel veya bağımsız bölüm bilgileri
 
 ## Örnek: Bedel Tahsili Yetkisi Yazılmadığı İçin Satış Tamamlanamadı
 
-Almanya’da yaşayan malik, Türkiye’deki dairesini satmak için yakınına vekaletname veriyor. Vekaletnamede satış yetkisi var, ama satış bedelini tahsil etme ve tapudaki parasal işlemleri tamamlama yetkisi açık yazılmamış.
+Almanya’da yaşayan malik, Türkiye’deki dairesini satmak için yakınına vekaletname veriyor. Vekaletnamede satış yetkisi var, ama satış bedelini tahsil etme ve tapudaki parasal işlemleri tamamlama yetkisi açık yazılmamış. 1 Aralık 2026'dan beri satış bedeli tapuda bir havuz hesabından da ödenebiliyor; paranın gideceği hesap başvuruda yazılıyor: [Tapuda Güvenli Ödeme Sistemi](/tr/blog/tapuda-guvenli-odeme-sistemi-almanyadan-satis).
 
 Alıcı ve temsilci tapu gününde hazır olsa bile işlem riskli hale geliyor. Banka, tapu ve taraflar arasında ek belge isteniyor. Bazen işlem erteleniyor, bazen yeni vekaletname gerekiyor.
 
@@ -484,7 +484,7 @@ Auch Ort, Bezirk, Grundbuchdaten, Parzelle oder Wohnungseinheit sollten je nach 
 
 ## Beispiel: Verkauf möglich, Kaufpreisempfang vergessen
 
-Ein Eigentümer in Deutschland erteilt seinem Bruder eine Vollmacht zum Verkauf einer Wohnung in der Türkei. Der Verkauf ist erwähnt, aber Kaufpreisempfang und Abwicklung der Zahlungs- und Gebührenfragen fehlen.
+Ein Eigentümer in Deutschland erteilt seinem Bruder eine Vollmacht zum Verkauf einer Wohnung in der Türkei. Der Verkauf ist erwähnt, aber Kaufpreisempfang und Abwicklung der Zahlungs- und Gebührenfragen fehlen. Seit 1. Dezember 2026 kann der Kaufpreis beim Tapu-Termin auch über ein Sperrkonto laufen; das Auszahlungskonto steht dann schon im Antrag: [Neues Zahlungssystem beim Grundbuchamt](/de/blog/tuerkei-immobilie-sicheres-zahlungssystem-tapu).
 
 Am Tapu-Termin entsteht Unsicherheit. Käufer, Bank oder Grundbuchamt verlangen zusätzliche Nachweise. Der Termin kann platzen, obwohl die Parteien eigentlich einig sind.
 

@@ -37,6 +37,8 @@ import { fotografliVekaletnameFormfehlerPost, tapuDevirVekaletnamesiPost } from 
 import { arrestWarrantCheckPost } from "./arrestWarrantCheckPost";
 import { arrestWarrantLiftPost } from "./arrestWarrantLiftPost";
 import { investorResidencePermitPost } from "./investorResidencePermitPost";
+import { inheritedFarmlandAymPost } from "./inheritedFarmlandAymPost";
+import { titleDeedSecurePaymentPost } from "./titleDeedSecurePaymentPost";
 import { germanDivorceTurkishStatusPost } from "./germanDivorceTurkishStatusPost";
 import { visaEntryBanTurkeyPost } from "./visaEntryBanTurkeyPost";
 import { militaryServiceTurkeyPost } from "./militaryServiceTurkeyPost";
@@ -1171,6 +1173,8 @@ const hiddenBlogSlugs = new Set([
 ]);
 
 const allBlogPosts: BlogPost[] = [
+  inheritedFarmlandAymPost,
+  titleDeedSecurePaymentPost,
   investorResidencePermitPost,
   arrestWarrantLiftPost,
   militaryServiceTurkeyPost,

@@ -23,11 +23,13 @@ export const serviceRelatedPosts: Record<string, string[]> = {
     "babalik-tanima-soybagi",
   ],
   erbrecht: [
+    "miras-kalan-tarla-payli-mulkiyet-aym-karari",
     "almanya-turkiye-miras-hukuku-rehberi",
     "veraset-ilami-nedir-nasil-alinir",
     "erbschaftsteuer-tuerkei-doppelbesteuerung-vermeiden",
   ],
   "vollmacht-apostille": [
+    "tapuda-guvenli-odeme-sistemi-almanyadan-satis",
     "vollmacht-fuer-die-tuerkei-leitfaden",
     "tuerkische-vollmacht-lichtbild-formfehler",
     "tapu-vollmacht-immobilie-tuerkei-uebertragung",
@@ -47,6 +49,7 @@ export const serviceRelatedPosts: Record<string, string[]> = {
     "hagb-einbuergerung-deutschland-tuerkei",
   ],
   immobilienrecht: [
+    "tapuda-guvenli-odeme-sistemi-almanyadan-satis",
     "gayrimenkul-haklari",
     "muris-muvazaasi-erbrecht-tuerkei-tapu-iptal-klage",
     "izale-i-suyu-paylasim-davasi",

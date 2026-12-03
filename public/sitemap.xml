@@ -1845,7 +1845,7 @@
     <xhtml:link rel="alternate" hreflang="tr" href="https://www.hasandogru.de/tr/blog/12-yargi-paketi-ortakligin-giderilmesi-mirascilar" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.hasandogru.de/en/blog/turkey-12th-judicial-package-inherited-property-auction" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hasandogru.de/de/blog/12-justizpaket-erbengemeinschaft-teilungsversteigerung" />
-    <lastmod>2026-07-30</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -1858,7 +1858,7 @@
     <xhtml:link rel="alternate" hreflang="tr" href="https://www.hasandogru.de/tr/blog/12-yargi-paketi-ortakligin-giderilmesi-mirascilar" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.hasandogru.de/en/blog/turkey-12th-judicial-package-inherited-property-auction" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hasandogru.de/de/blog/12-justizpaket-erbengemeinschaft-teilungsversteigerung" />
-    <lastmod>2026-07-30</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -2085,7 +2085,7 @@
     <xhtml:link rel="alternate" hreflang="tr" href="https://www.hasandogru.de/tr/blog/tapu-devir-vekaletnamesi-almanya" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.hasandogru.de/en/blog/turkish-title-deed-transfer-power-of-attorney" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hasandogru.de/de/blog/tapu-vollmacht-immobilie-tuerkei-uebertragung" />
-    <lastmod>2026-08-25</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -2098,7 +2098,7 @@
     <xhtml:link rel="alternate" hreflang="tr" href="https://www.hasandogru.de/tr/blog/tapu-devir-vekaletnamesi-almanya" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.hasandogru.de/en/blog/turkish-title-deed-transfer-power-of-attorney" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hasandogru.de/de/blog/tapu-vollmacht-immobilie-tuerkei-uebertragung" />
-    <lastmod>2026-08-25</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -2631,6 +2631,42 @@
     <xhtml:link rel="alternate" hreflang="tr" href="https://www.hasandogru.de/tr/blog/yatirim-karsiligi-ikamet-izni-almanyada-yasayanlar" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hasandogru.de/de/blog/aufenthaltserlaubnis-tuerkei-geldanlage" />
     <lastmod>2026-11-18</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.hasandogru.de/de/blog/geerbtes-ackerland-tuerkei-miteigentum-verfassungsgericht</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.hasandogru.de/de/blog/geerbtes-ackerland-tuerkei-miteigentum-verfassungsgericht" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://www.hasandogru.de/tr/blog/miras-kalan-tarla-payli-mulkiyet-aym-karari" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hasandogru.de/de/blog/geerbtes-ackerland-tuerkei-miteigentum-verfassungsgericht" />
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.hasandogru.de/tr/blog/miras-kalan-tarla-payli-mulkiyet-aym-karari</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.hasandogru.de/de/blog/geerbtes-ackerland-tuerkei-miteigentum-verfassungsgericht" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://www.hasandogru.de/tr/blog/miras-kalan-tarla-payli-mulkiyet-aym-karari" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hasandogru.de/de/blog/geerbtes-ackerland-tuerkei-miteigentum-verfassungsgericht" />
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.hasandogru.de/de/blog/tuerkei-immobilie-sicheres-zahlungssystem-tapu</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.hasandogru.de/de/blog/tuerkei-immobilie-sicheres-zahlungssystem-tapu" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://www.hasandogru.de/tr/blog/tapuda-guvenli-odeme-sistemi-almanyadan-satis" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hasandogru.de/de/blog/tuerkei-immobilie-sicheres-zahlungssystem-tapu" />
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.hasandogru.de/tr/blog/tapuda-guvenli-odeme-sistemi-almanyadan-satis</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.hasandogru.de/de/blog/tuerkei-immobilie-sicheres-zahlungssystem-tapu" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://www.hasandogru.de/tr/blog/tapuda-guvenli-odeme-sistemi-almanyadan-satis" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hasandogru.de/de/blog/tuerkei-immobilie-sicheres-zahlungssystem-tapu" />
+    <lastmod>2026-12-03</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
