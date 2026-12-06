@@ -4,6 +4,7 @@ import { motion, useScroll, useSpring } from "motion/react";
 import type { ReactNode } from "react";
 import { useLanguage } from "../context/LanguageContext";
 import { useSEO, SITE_URL } from "../hooks/useSEO";
+import { ogPostCard } from "../data/ogImages";
 import { blogPosts } from "../data/blogPosts";
 import type { BlogPost as BlogPostType } from "../data/blogPosts";
 import { SchemaOrg } from "../components/SchemaOrg";
@@ -4065,15 +4066,9 @@ export function BlogPost() {
         ? (post.metaDescriptionTR || post.excerptTR)
         : (post.metaDescriptionEN || post.excerptEN))
     : '';
-  const currentImage = post?.slugTR === 'almanya-turkiye-alacak-tahsili-icra'
-    ? `${SITE_URL}/assets/debt_collection_law-BB5vtc8j.png`
-    : post?.schemaImage
-      ? post.schemaImage
-    : post?.slugTR === 'almanya-turkiye-miras-hukuku-rehberi'
-      ? `${SITE_URL}/assets/inheritance_fraud_law-BxjZQ9m1.png`
-      : post?.slugTR === 'veraset-ilami-nedir-nasil-alinir' && language !== 'tr'
-        ? `${SITE_URL}/assets/inheritance_fraud_law-BxjZQ9m1.png`
-      : post?.image;
+  // Share/schema image: the 1200x630 JPG card made from the post's own picture (public/og/posts).
+  // The old hardcoded .png/.avif asset URLs went stale with every build hash and returned 404.
+  const currentImage = ogPostCard(post?.image) ?? `/og/default-${language}.jpg`;
   const currentArticleAuthor = post?.articleAuthor
     ? post.articleAuthor
     : post?.slugTR === 'almanya-bosanma-turkiye-tanima-tenfiz'

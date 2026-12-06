@@ -1728,20 +1728,20 @@ export function ServiceDetail() {
       {
         "@type": "ListItem",
         "position": 1,
-        "name": language === 'de' ? "Startseite" : "Ana Sayfa",
+        "name": language === 'de' ? "Startseite" : language === 'tr' ? "Ana Sayfa" : "Home",
         "item": `https://www.hasandogru.de/${language}`
       },
       {
         "@type": "ListItem",
         "position": 2,
-        "name": language === 'de' ? "Leistungen" : "Hizmetler",
+        "name": language === 'de' ? "Leistungen" : language === 'tr' ? "Hizmetler" : "Services",
         "item": `https://www.hasandogru.de/${language}/${servicesSegment}`
       },
       {
         "@type": "ListItem",
         "position": 3,
         "name": title,
-        "item": `https://www.hasandogru.de/${language}/${servicesSegment}/${language === 'de' ? service.slugDE : service.slugTR}`
+        "item": `https://www.hasandogru.de/${language}/${servicesSegment}/${language === 'de' ? service.slugDE : language === 'tr' ? service.slugTR : ((service as any).slugEN || service.slugDE)}`
       }
     ]
   };

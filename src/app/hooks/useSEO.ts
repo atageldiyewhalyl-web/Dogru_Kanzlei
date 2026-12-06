@@ -1,5 +1,7 @@
 import { useEffect } from 'react';
 import { TITLE_OVERRIDES } from '../data/titleOverrides';
+import { DESCRIPTION_OVERRIDES } from '../data/descriptionOverrides';
+import { ogPageCard } from '../data/ogImages';
 
 const SITE_URL = 'https://www.hasandogru.de';
 
@@ -61,8 +63,9 @@ export function useSEO(config: SEOConfig) {
     const title = TITLE_OVERRIDES[overridePath] ?? config.title;
     document.title = title;
 
-    // Description
-    setMetaTag('description', config.description, true);
+    // Description (shortened override per path wins)
+    const description = DESCRIPTION_OVERRIDES[overridePath] ?? config.description;
+    setMetaTag('description', description, true);
 
     // Keywords
     if (config.keywords) {
@@ -77,7 +80,7 @@ export function useSEO(config: SEOConfig) {
 
     // Open Graph
     setMetaTag('og:title', TITLE_OVERRIDES[overridePath] ?? (config.ogTitle || config.title));
-    setMetaTag('og:description', config.ogDescription || config.description);
+    setMetaTag('og:description', DESCRIPTION_OVERRIDES[overridePath] ?? (config.ogDescription || config.description));
     setMetaTag('og:url', canonicalUrl);
     setMetaTag('og:type', config.ogType || 'website');
     const ogLocale = config.lang === 'de' ? 'de_DE' : config.lang === 'tr' ? 'tr_TR' : 'en_GB';
@@ -93,11 +96,18 @@ export function useSEO(config: SEOConfig) {
         document.head.appendChild(el);
       });
     setMetaTag('og:site_name', 'Doğru Kanzlei');
-    const defaultOgImage = `${SITE_URL}/logo.png`;
-    const rawOgImage = config.ogImage || defaultOgImage;
+    // Share image: always a 1200x630 JPG card from /og (pages pass their own card, e.g. blog posts);
+    // anything else (AVIF, the square logo, hashed asset URLs) falls back to the page or language card.
+    const rawOgImage = config.ogImage && /\/og\/.+\.jpg$/.test(config.ogImage)
+      ? config.ogImage
+      : ogPageCard(overridePath, config.lang);
     const finalOgImage = rawOgImage.startsWith('http') ? rawOgImage : `${SITE_URL}${rawOgImage}`;
 
     setMetaTag('og:image', finalOgImage);
+    setMetaTag('og:image:width', '1200');
+    setMetaTag('og:image:height', '630');
+    setMetaTag('og:image:type', 'image/jpeg');
+    setMetaTag('og:image:alt', title);
 
     if (config.article) {
       if (config.article.publishedTime) {
@@ -126,7 +136,8 @@ export function useSEO(config: SEOConfig) {
     // Twitter Card
     setMetaTag('twitter:card', 'summary_large_image', true);
     setMetaTag('twitter:title', title, true);
-    setMetaTag('twitter:description', config.description, true);
+    setMetaTag('twitter:description', description, true);
+    setMetaTag('twitter:image:alt', title, true);
     setMetaTag('twitter:image', finalOgImage, true);
 
     // Lang alternates — country-specific codes for broader geo-targeting
@@ -163,7 +174,7 @@ export function useSEO(config: SEOConfig) {
     if (config.noindex) {
       setMetaTag('robots', 'noindex, nofollow', true);
     } else {
-      setMetaTag('robots', 'index, follow', true);
+      setMetaTag('robots', 'index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1', true);
     }
   }, [config.title, config.description, config.canonical, config.ogImage, config.ogTitle, config.ogDescription, config.ogType, config.lang, config.alternateLang, config.alternateLangs, config.exactHreflangs, config.xDefault, config.noindex, config.keywords, config.article]);
 }

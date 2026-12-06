@@ -3820,7 +3820,7 @@ Declare the Turkish inheritance in Germany. Apply for credit of Turkish inherita
 
 ## Handle Your Turkish Inheritance with Doğru Kanzlei
 
-[Doğru Kanzlei](/en/services/erbrecht) holds dual bar membership with the **Ankara Bar Association** and the **Karlsruhe Bar Association** (§ 207 BRAO). We handle Turkish inheritance proceedings directly — without a relay through a third-party Turkish law firm you have never met.
+[Doğru Kanzlei](/en/services/inheritance-law) holds dual bar membership with the **Ankara Bar Association** and the **Karlsruhe Bar Association** (§ 207 BRAO). We handle Turkish inheritance proceedings directly — without a relay through a third-party Turkish law firm you have never met.
 
 We access UYAP (Turkey's Justice Portal) through the attorney portal, monitor all filing deadlines in real time, and manage every step of the process from our office in Mannheim. Attorney Hasan Doğru spent approximately a decade as a member of Turkey's Special Operations (Özel Harekat) unit before his legal career — giving our estate litigation work a perspective on how Turkish institutions operate that very few lawyers can match.
 
@@ -5724,7 +5724,7 @@ If you suspect a family member may attempt to sell or transfer an asset before t
 
 ## 8. Handle the Turkish Certificate of Inheritance with Doğru Kanzlei
 
-[Doğru Kanzlei](https://www.hasandogru.de/en/services/erbrecht) holds dual bar membership with the **Ankara Bar Association** and the **Karlsruhe Bar Association** (§ 207 BRAO). We access Turkey's UYAP attorney portal directly from our Mannheim office — no third-party relay through a separate Turkish law firm.
+[Doğru Kanzlei](/en/services/inheritance-law) holds dual bar membership with the **Ankara Bar Association** and the **Karlsruhe Bar Association** (§ 207 BRAO). We access Turkey's UYAP attorney portal directly from our Mannheim office — no third-party relay through a separate Turkish law firm.
 
 Founding attorney **Av. Hasan Doğru** spent approximately a decade as a member of Turkey's Special Operations unit (Özel Harekat) before his legal career — giving our estate work a practical understanding of Turkish institutional processes that purely academic training does not provide.
 
@@ -8409,7 +8409,7 @@ Cross-border financial orders cases between Germany and Turkey sit at one of the
 
 We handle Tenfiz cases in financial orders matters from start to finish, entirely remotely. From helping you obtain the power of attorney at your nearest Turkish consulate to preparing the apostilled documents, drafting the Turkish petition and attending hearings in Turkey, every step is managed on your behalf. Our petitions always cite the current Yargıtay case law and explicitly address the legal translation of Aufenthaltsbestimmungsrecht and Umgangsrecht — the technical details that determine whether a Tenfiz application succeeds or fails.
 
-When your cross-border matter also touches [Inheritance Law](/en/services/erbrecht), [Criminal Law](/en/services/strafrecht) or broader [Doğru Kanzlei Services](/en/services), we can coordinate the Turkish-law side from one office.
+When your cross-border matter also touches [Inheritance Law](/en/services/inheritance-law), [Criminal Law](/en/services/strafrecht) or broader [Doğru Kanzlei Services](/en/services), we can coordinate the Turkish-law side from one office.
 
 [Contact Doğru Kanzlei on WhatsApp →](https://wa.me/4917661221210)
 

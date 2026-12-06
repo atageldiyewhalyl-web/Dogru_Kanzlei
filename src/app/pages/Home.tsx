@@ -51,13 +51,6 @@ const HOME_SCHEMA = {
       "closes": "18:00"
     }
   ],
-  "aggregateRating": {
-    "@type": "AggregateRating",
-    "ratingValue": "5.0",
-    "reviewCount": "70",
-    "bestRating": "5",
-    "worstRating": "1"
-  },
   "sameAs": [
     "https://maps.app.goo.gl/GujBeApHPpj1Vzjd9",
     "https://www.anwalt.de/hasan-dogru",

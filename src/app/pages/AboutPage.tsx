@@ -1,4 +1,5 @@
 import { About } from "../components/About";
+import heroImage from "@/assets/Hero 1.avif";
 import { useLanguage } from "../context/LanguageContext";
 import { useSEO, SITE_URL } from "../hooks/useSEO";
 import { SchemaOrg } from "../components/SchemaOrg";
@@ -11,7 +12,7 @@ const PERSON_SCHEMA = {
   "jobTitle": "Avukat / ausländischer Rechtsanwalt (§ 207 BRAO)",
   "description": "Turkish law specialist (Avukat). Member of the Ankara Bar Association (No. 47068) and registered with the Karlsruhe Bar Association under §207 BRAO. 15+ years experience in Turkish-German cross-border law.",
   "url": "https://www.hasandogru.de/de/ueber-uns",
-  "image": "https://www.hasandogru.de/assets/hero-Bn0oq0cB.avif",
+  "image": `${SITE_URL}${heroImage}`,
   "worksFor": {
     "@type": "LegalService",
     "name": "Doğru Kanzlei",
