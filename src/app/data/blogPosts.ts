@@ -328,7 +328,7 @@ Mannheim'da faaliyet gösteren, hem Türk hem de Alman hukukuna hâkim bir büro
 - Vekâletnameniz Türkiye'ye ulaştıktan sonraki yasal işlemleri de bizzat takip ediyoruz.
 
 **Avukat Hasan Doğru | Doğru Kanzlei**
-📍 R1 16, 68161 Mannheim
+📍 R 1, 16 (4. OG), 68161 Mannheim
 📞 +49 176 612 21210
 ✉️ info@hasandogru.de
 💬 WhatsApp üzerinden de ulaşabilirsiniz
@@ -4507,7 +4507,7 @@ Sie müssen nicht in die Türkei fliegen, keinen Urlaub nehmen und keine Monate 
 Stellen Sie die Unterlagen zusammen, kontaktieren Sie uns — den Rest erledigen wir.
 
 **Avukat Hasan Doğru | Doğru Kanzlei**
-📍 R1 16, 68161 Mannheim
+📍 R 1, 16 (4. OG), 68161 Mannheim
 📞 +49 176 612 21210
 ✉️ info@hasandogru.de
 💬 Auch per WhatsApp erreichbar
@@ -4741,7 +4741,7 @@ Almanya'dan Türkiye'deki boşanma kararınızı tanıtmak için Türkiye'ye git
 Belgelerinizi toparlayın, bize ulaşın — gerisini biz halledelim.
 
 **Avukat Hasan Doğru | Doğru Kanzlei**
-📍 R1 16, 68161 Mannheim
+📍 R 1, 16 (4. OG), 68161 Mannheim
 📞 +49 176 612 21210
 ✉️ info@hasandogru.de
 💬 WhatsApp üzerinden de ulaşabilirsiniz.
@@ -7168,7 +7168,7 @@ Verbundene Verfahren — Tenfiz eines deutschen Urteils, Strafanzeige wegen Betr
 
 **Kontakt:**
 Doğru Kanzlei | Av. Hasan Doğru
-Mannheim: R1 16, 68161 Mannheim | Tel: +49 176 6122 1210
+Mannheim: R 1, 16 (4. OG), 68161 Mannheim | Tel: +49 176 6122 1210
 Ankara: Aşağı Ovecler Mah. 1322. Cd. 45/9, Çankaya | Tel: +90 533 237 5918
 E-Mail: info@hasandogru.de | Web: www.hasandogru.de
 
@@ -7433,7 +7433,7 @@ Bağlantılı davalar — tenfiz, dolandırıcılık şikâyeti (TCK m. 157), g�
 
 **İletişim:**
 Doğru Kanzlei | Av. Hasan Doğru
-Mannheim: R1 16, 68161 Mannheim | Tel: +49 176 6122 1210
+Mannheim: R 1, 16 (4. OG), 68161 Mannheim | Tel: +49 176 6122 1210
 Ankara: Aşağı Ovecler Mah. 1322. Cd. 45/9, Çankaya | Tel: +90 533 237 59 18
 E-posta: info@hasandogru.de | Web: www.hasandogru.de
 
@@ -7709,7 +7709,7 @@ Connected proceedings — Tenfiz of a German judgment, criminal fraud complaints
 
 **Contact:**
 Doğru Kanzlei | Av. Hasan Doğru
-Mannheim: R1 16, 68161 Mannheim | Tel: +49 176 6122 1210
+Mannheim: R 1, 16 (4. OG), 68161 Mannheim | Tel: +49 176 6122 1210
 Ankara: Aşağı Ovecler Mah. 1322. Cd. 45/9, Çankaya | Tel: +90 533 237 5918
 Email: info@hasandogru.de | Web: www.hasandogru.de
 
@@ -9543,7 +9543,7 @@ Als Kanzlei in Mannheim mit Kenntnissen beider Rechtssysteme:
 - **Vertreten wir Sie in der Türkei** — mit der Vollmacht, die wir gemeinsam erarbeitet haben
 
 **Avukat Hasan Doğru | Doğru Kanzlei**
-📍 R1 16, 68161 Mannheim
+📍 R 1, 16 (4. OG), 68161 Mannheim
 📞 +49 176 612 21210
 ✉️ info@hasandogru.de
 💬 Auch per WhatsApp erreichbar
@@ -9780,7 +9780,7 @@ Mannheim'da Türk ve Alman hukukunu bilen bir büro olarak:
 - Türkiye'deki işlemleri, gönderilen vekâletname ile bizzat takip ederiz
 
 **Avukat Hasan Doğru | Doğru Kanzlei**
-📍 R1 16, 68161 Mannheim
+📍 R 1, 16 (4. OG), 68161 Mannheim
 📞 +49 176 612 21210
 ✉️ info@hasandogru.de
 💬 WhatsApp üzerinden de ulaşabilirsiniz
@@ -10136,7 +10136,7 @@ Straftaten über WhatsApp, Telefon oder soziale Medien.
 In der Türkei wurde eine Straftat gegen Sie begangen — und Sie sind in Deutschland. Das Wichtigste, was Sie jetzt tun können: **Zeitverlust vermeiden und einen Anwalt konsultieren, bevor die 6-Monats-Frist abläuft.**
 
 **Avukat Hasan Doğru | Doğru Kanzlei**
-📍 R1 16, 68161 Mannheim
+📍 R 1, 16 (4. OG), 68161 Mannheim
 📞 +49 176 612 21210
 ✉️ info@hasandogru.de
 💬 Auch per WhatsApp erreichbar
@@ -10208,7 +10208,7 @@ Dilekçede şunlar bulunmalıdır:
 Türkiye'de size karşı bir suç işlendi ve Almanya'dasınız. Yapmanız gereken ilk şey, 6 aylık şikayet süresini aklınızda tutarak **vakit kaybetmeden bir avukattan değerlendirme almaktır.**
 
 **Avukat Hasan Doğru | Doğru Kanzlei**
-📍 R1 16, 68161 Mannheim
+📍 R 1, 16 (4. OG), 68161 Mannheim
 📞 +49 176 612 21210
 ✉️ info@hasandogru.de
 💬 WhatsApp üzerinden de ulaşabilirsiniz

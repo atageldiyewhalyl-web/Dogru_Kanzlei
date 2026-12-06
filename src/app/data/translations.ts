@@ -21,8 +21,6 @@ export const translations = {
     hero_cta_secondary: "Our Services",
 
     // Stats Card
-    stats_years_title: "15 Years of Experience",
-    stats_years_subtitle: "Built on Trust and Expertise",
 
     // Lawyer Card
     lawyer_role: "Turkish Law Specialist",
@@ -160,8 +158,6 @@ export const translations = {
     hero_cta_secondary: "Hizmetlerimiz",
 
     // Stats Card
-    stats_years_title: "15 Yıllık Deneyim",
-    stats_years_subtitle: "Güven ve Otorite Temelinde",
 
     // Lawyer Card
     lawyer_role: "Türk Hukuku Avukatı",
@@ -299,8 +295,6 @@ export const translations = {
     hero_cta_secondary: "Unsere Leistungen",
 
     // Stats Card
-    stats_years_title: "15 Jahre Erfahrung",
-    stats_years_subtitle: "Auf Basis von Vertrauen und Kompetenz",
 
     // Lawyer Card
     lawyer_role: "Experte für türkisches Recht",

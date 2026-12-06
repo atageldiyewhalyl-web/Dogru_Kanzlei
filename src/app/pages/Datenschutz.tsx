@@ -62,7 +62,7 @@ export function Datenschutz() {
               <p className="mb-8">
                 Verantwortlich für die Datenverarbeitung auf dieser Website ist:<br />
                 Hasan Doğru<br />
-                R1 16, 68161 Mannheim<br />
+                R 1, 16 (4. OG), 68161 Mannheim<br />
                 E-Mail: info@hasandogru.de<br />
                 Telefon: +49 176 61221210
               </p>
@@ -162,7 +162,7 @@ export function Datenschutz() {
               <p className="mb-8">
                 Bu web sitesindeki veri işlemeden sorumlu olan kişi:<br />
                 Hasan Doğru<br />
-                R1 16, 68161 Mannheim<br />
+                R 1, 16 (4. OG), 68161 Mannheim<br />
                 E-posta: info@hasandogru.de<br />
                 Telefon: +49 176 61221210
               </p>

@@ -9,7 +9,7 @@ export function Contact() {
     {
       city: "Mannheim",
       country: language === "tr" ? "Almanya" : language === "en" ? "Germany" : "Deutschland",
-      address: `R1 16\n68161 Mannheim, ${language === "tr" ? "Almanya" : language === "en" ? "Germany" : "Deutschland"}`,
+      address: `R 1, 16 (4. OG)\n68161 Mannheim, ${language === "tr" ? "Almanya" : language === "en" ? "Germany" : "Deutschland"}`,
       phone: "+4917661221210",
       emails: ["info@hasandogru.de"],
       hours: language === "tr" ? "Pzt–Cmt: 09:00 – 18:00" : "Mo–Sa: 09:00 – 18:00",

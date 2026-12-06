@@ -10,7 +10,7 @@ const PERSON_SCHEMA = {
   "@type": "Person",
   "name": "Hasan Doğru",
   "jobTitle": "Avukat / ausländischer Rechtsanwalt (§ 207 BRAO)",
-  "description": "Turkish law specialist (Avukat). Member of the Ankara Bar Association (No. 47068) and registered with the Karlsruhe Bar Association under §207 BRAO. 15+ years experience in Turkish-German cross-border law.",
+  "description": "Turkish law specialist (Avukat). Member of the Ankara Bar Association (No. 47068) and registered with the Karlsruhe Bar Association under §207 BRAO.",
   "url": "https://www.hasandogru.de/de/ueber-uns",
   "image": `${SITE_URL}${heroImage}`,
   "worksFor": {

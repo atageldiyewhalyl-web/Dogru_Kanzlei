@@ -33,7 +33,7 @@ const HOME_SCHEMA = {
   "email": "info@hasandogru.de",
   "address": {
     "@type": "PostalAddress",
-    "streetAddress": "R1 16",
+    "streetAddress": "R 1, 16 (4. OG)",
     "addressLocality": "Mannheim",
     "postalCode": "68161",
     "addressCountry": "DE"
