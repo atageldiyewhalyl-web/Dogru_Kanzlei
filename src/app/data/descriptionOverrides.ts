@@ -30,7 +30,7 @@ export const DESCRIPTION_OVERRIDES: Record<string, string> = {
   "/de/blog/tuerkei-immobilie-sicheres-zahlungssystem-tapu": "Seit 1. Dezember 2026 kann der Kaufpreis in der Türkei über ein Sperrkonto laufen. Was das für Käufer und Verkäufer in Deutschland bedeutet.",
   "/de/blog/tuerkische-vollmacht-kosten-2026": "Was kostet eine türkische Vollmacht aus Deutschland? Konsulatsgebühr, Notarkosten, Apostille und Übersetzung – Gesamtkosten 2026 im Vergleich.",
   "/de/blog/tuerkischer-anwalt-mannheim-erstberatung": "Erstberatung beim türkischen Anwalt in Mannheim: Ablauf des ersten Gesprächs, nötige Dokumente und woran Sie Kenntnis im türkischen Recht erkennen.",
-  "/de/blog/tuerkischer-notar-deutschland": "Einen türkischen Notar gibt es in Deutschland nicht. So erhalten Sie dennoch eine in der Türkei gültige Vollmacht: Konsulat oder Notar mit Apostille.",
+  "/de/blog/tuerkischer-notar-deutschland": "Kein türkischer Notar in Deutschland? Das türkische Konsulat stellt Vollmachten für die Türkei aus – oder ein deutscher Notar mit Apostille. Was wann passt.",
   "/de/blog/tuerkisches-strafrecht-anwalt-deutschland": "Anwalt für türkisches Strafrecht in Deutschland gesucht? Doğru Kanzlei verteidigt vor türkischen Strafgerichten – direkt, ohne Umwege, mit CMK-Expertise.",
   "/de/blog/tuerkisches-testament-deutschland": "Türkisches Testament in Deutschland: wann es gültig ist, wann nicht – und was Erben sofort tun müssen, wenn sie ein handgeschriebenes Dokument finden.",
   "/de/blog/unterhalt-tuerkisches-recht": "Unterhalt nach türkischem Recht: Yoksulluk Nafakası, İştirak Nafakası, Durchsetzung in Deutschland und anwendbares Recht bei türkisch-deutschen Ehen.",

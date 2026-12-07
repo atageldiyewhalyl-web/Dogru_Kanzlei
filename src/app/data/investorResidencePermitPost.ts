@@ -92,7 +92,7 @@ Almanya'daki Türk toplumunun büyük bölümü için bu karar yeni bir ihtiyaç
 | Durumunuz | Bu izne ihtiyacınız var mı? |
 |---|---|
 | Türk vatandaşısınız (Alman vatandaşlığınız da olsa) | Hayır. Türkiye'de yaşamak için ikamet iznine ihtiyacınız yoktur. |
-| Mavi Kart sahibisiniz | Hayır. Mavi Kart sahipleri ikamet izninden muaftır. |
+| Mavi Kart sahibisiniz | Hayır. Mavi Kart sahipleri ikamet izninden muaftır ([Mavi Kart hakları](/tr/blog/mavi-kart-haklari-rehberi)). |
 | Türk vatandaşlığından izinle çıktınız, Mavi Kart'ınız yok | Önce [Mavi Kart](/tr/hizmetler/mavi-kart) hakkınız incelenmelidir; çoğu durumda yatırım gerektirmeyen yol budur. |
 | Türk vatandaşıyla evli bir yabancısınız | Kural olarak hayır. Aile ikamet izni yatırım şartı aramaz. |
 | Türk vatandaşı olmayan hayat arkadaşınızla evli değilsiniz | Aile ikamet izni evlilik bağına dayanır. Yatırım karşılığı ikamet izni hayat arkadaşınız için bir seçenek olabilir. |

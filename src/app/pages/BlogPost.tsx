@@ -1,5 +1,5 @@
 import { useParams, Link } from "react-router";
-import { ArrowLeft, Clock, Calendar, MessageCircle, Quote, User } from "lucide-react";
+import { ArrowLeft, Clock, Calendar, MessageCircle, Phone, Quote, User } from "lucide-react";
 import { motion, useScroll, useSpring } from "motion/react";
 import type { ReactNode } from "react";
 import { useLanguage } from "../context/LanguageContext";
@@ -10,6 +10,7 @@ import type { BlogPost as BlogPostType } from "../data/blogPosts";
 import { SchemaOrg } from "../components/SchemaOrg";
 import { FAQItem } from "../components/FAQItem";
 import { openWhatsAppLeadCapture } from "../components/WhatsAppLeadCapture";
+import { OFFICE_PHONE, OFFICE_PHONE_DISPLAY, trackPhoneClick } from "../utils/phone";
 import { extractFaqsFromContent } from "../utils/schemaUtils";
 import { usePrerender } from "../hooks/usePrerender";
 import hasanMainHero from "@/assets/Hasan dogru main hero 1.webp";
@@ -3946,6 +3947,101 @@ function BlogWhatsAppCTA({
   );
 }
 
+// Calm contact box rendered where a post body contains the line `[[kontakt]]`.
+// Offers every existing contact path side by side (WhatsApp form, phone, contact section)
+// for readers who are not ready for a form. No fees, no outcome promises; scope note per § 207 BRAO.
+function getBlogContactOptionsCopy(language: string) {
+  if (language === 'tr') {
+    return {
+      eyebrow: 'İletişim',
+      title: 'Sorunuzu kısaca bize iletin',
+      body: 'Konuyu ve elinizdeki belgeleri birkaç cümleyle yazın. Av. Hasan Doğru durumunuzu Türk hukuku açısından değerlendirir; görüşme Türkçe veya Almanca yapılabilir. Size en uygun iletişim yolunu seçin.',
+      whatsapp: 'WhatsApp formunu aç',
+      call: 'Ara',
+      hours: 'Pzt–Cmt 09:00–18:00',
+      all: 'Tüm iletişim bilgileri',
+      scope: 'Danışmanlık yalnızca Türk hukuku kapsamındadır (§ 207 BRAO).',
+    };
+  }
+  if (language === 'en') {
+    return {
+      eyebrow: 'Contact',
+      title: 'Ask us briefly about your matter',
+      body: 'Describe in a few sentences what it is about and which documents you already have. Av. Hasan Doğru looks at your situation under Turkish law, in Turkish or German. Choose the way of contact that suits you.',
+      whatsapp: 'Open WhatsApp form',
+      call: 'Call',
+      hours: 'Mon–Sat 09:00–18:00',
+      all: 'All contact details',
+      scope: 'Advice on Turkish law only (§ 207 BRAO).',
+    };
+  }
+  return {
+    eyebrow: 'Kontakt',
+    title: 'Ihre Frage kurz mit uns klären',
+    body: 'Schildern Sie in wenigen Sätzen, worum es geht und welche Unterlagen Sie bereits haben. Av. Hasan Doğru ordnet Ihr Anliegen nach türkischem Recht ein, auf Deutsch oder Türkisch. Wählen Sie den Weg, der Ihnen am angenehmsten ist.',
+    whatsapp: 'WhatsApp-Formular öffnen',
+    call: 'Anrufen',
+    hours: 'Mo–Sa 09:00–18:00 Uhr',
+    all: 'Alle Kontaktwege',
+    scope: 'Beratung ausschließlich im türkischen Recht (§ 207 BRAO).',
+  };
+}
+
+function BlogContactOptions({
+  language,
+  contactHref,
+  leadDetail,
+}: {
+  language: string;
+  contactHref: string;
+  leadDetail: { service?: string; situation?: string };
+}) {
+  const copy = getBlogContactOptionsCopy(language);
+  return (
+    <aside
+      aria-label={copy.eyebrow}
+      className="my-10 rounded-lg border border-[#8B6E2A]/25 bg-[#F7F5F0] p-5 sm:p-6 md:my-16 md:rounded-xl md:p-8"
+    >
+      <p className="mb-3 font-sans text-[9px] font-bold uppercase tracking-[0.18em] text-[#7A5F20] md:text-[11px] md:tracking-[0.22em]">
+        {copy.eyebrow}
+      </p>
+      <h3 className="mb-3 font-serif text-[24px] leading-[1.15] text-[#1C3829] md:text-[30px]">
+        {copy.title}
+      </h3>
+      <p className="m-0 max-w-2xl text-[15px] leading-7 text-[#444] md:text-[17px] md:leading-8">
+        {copy.body}
+      </p>
+      <div className="mt-6 flex flex-col gap-3 border-t border-[#1C3829]/10 pt-5 sm:flex-row sm:flex-wrap sm:items-center">
+        <button
+          type="button"
+          onClick={() => openWhatsAppLeadCapture(leadDetail)}
+          className="inline-flex min-h-[48px] items-center justify-center gap-2 rounded-full bg-[#8B6E2A] px-6 py-3 font-sans text-[10px] font-bold uppercase tracking-[0.14em] text-white transition-colors duration-300 hover:bg-[#1C3829] sm:text-[11px]"
+        >
+          <MessageCircle size={16} className="shrink-0" />
+          <span>{copy.whatsapp}</span>
+        </button>
+        <a
+          href={`tel:${OFFICE_PHONE}`}
+          onClick={() => trackPhoneClick('blog_contact_box')}
+          className="inline-flex min-h-[48px] items-center justify-center gap-2 rounded-full border border-[#1C3829]/25 bg-white px-6 py-3 font-sans text-[10px] font-bold uppercase tracking-[0.14em] text-[#1C3829] no-underline transition-colors duration-300 hover:border-[#8B6E2A] hover:text-[#8B6E2A] sm:text-[11px]"
+        >
+          <Phone size={15} className="shrink-0" />
+          <span>{copy.call}: {OFFICE_PHONE_DISPLAY}</span>
+        </a>
+        <a
+          href={contactHref}
+          className="inline-flex items-center justify-center px-2 py-2 font-sans text-[13px] font-semibold text-[#8B6E2A] underline decoration-[#8B6E2A]/30 underline-offset-4 transition-colors hover:text-[#1C3829]"
+        >
+          {copy.all}
+        </a>
+      </div>
+      <p className="mb-0 mt-4 font-sans text-[12px] leading-5 text-[#1C3829]/65">
+        {copy.hours} · {copy.scope}
+      </p>
+    </aside>
+  );
+}
+
 function processInlineStyles(text: string) {
   // First split by bold markers
   const boldParts = text.split(/(\*\*.*?\*\*)/g);
@@ -4640,6 +4736,22 @@ export function BlogPost() {
                   while (i < lines.length) {
                     const line = lines[i];
                     const trimmedLine = line.trim();
+                    if (trimmedLine === '[[kontakt]]') {
+                      renderedElements.push(
+                        <BlogContactOptions
+                          key={`contact-options-${i}`}
+                          language={language}
+                          contactHref={paths.contact}
+                          leadDetail={productFunnel
+                            ? getProductLeadCaptureDetail(productFunnel, language)
+                            : whatsappCTATopic
+                              ? { service: getBlogWhatsAppService(whatsappCTATopic), situation: title }
+                              : { situation: title }}
+                        />
+                      );
+                      i++;
+                      continue;
+                    }
                     if (trimmedLine === '[[video]]') {
                       if (post.video) {
                         renderedElements.push(<BlogVideo key={`video-${i}`} video={post.video} title={title} language={language} />);

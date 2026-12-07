@@ -263,7 +263,7 @@ Kanzlei pratiğimizde açık bir örüntü görüyoruz: Muris muvazaası, miras�
 
 ## Mavi Kart Sahipleri İçin Özel Tuzak
 
-Almanya'da Alman vatandaşlığına geçmiş ve Türk vatandaşlığından çıkmış kişiler, Mavi Kart (5901 Sayılı Kanun m. 28) alabilmektedir. Mavi Kart sahipleri, prensipte Türk vatandaşlarıyla aynı miras haklarına sahiptir: Türkiye'de taşınmaz edinebilir, veraset ilamı alabilir ve Türk mahkemelerinde dava açabilirler.
+Almanya'da Alman vatandaşlığına geçmiş ve Türk vatandaşlığından çıkmış kişiler, Mavi Kart (5901 Sayılı Kanun m. 28) alabilmektedir. Mavi Kart sahipleri, prensipte Türk vatandaşlarıyla aynı miras haklarına sahiptir: Türkiye'de taşınmaz edinebilir, veraset ilamı alabilir ve Türk mahkemelerinde dava açabilirler (ayrıntılar: [Mavi Kart hakları rehberi](/tr/blog/mavi-kart-haklari-rehberi)).
 
 Ancak pratikte ciddi sorunlar ortaya çıkmaktadır:
 
