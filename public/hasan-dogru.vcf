@@ -1,0 +1,14 @@
+BEGIN:VCARD
+VERSION:3.0
+N:Doğru;Hasan;;Av.;
+FN:Av. Hasan Doğru
+ORG:Doğru Kanzlei / Doğru Hukuk
+TITLE:Avukat
+TEL;TYPE=WORK,CELL,VOICE:+4917661221210
+TEL;TYPE=WORK,VOICE:+905332375918
+EMAIL;TYPE=INTERNET,WORK:info@hasandogru.de
+URL:https://www.hasandogru.de
+ADR;TYPE=WORK:;;R 1\, 16 (4. OG);Mannheim;;68161;Deutschland
+ADR;TYPE=WORK:;;Kazım Özalp Mah. Reşit Galip Cad. No: 54/8;Çankaya / Ankara;;;Türkiye
+NOTE:Rechtsanwaltskammer Ankara · Nr. 47068. Mitglied der Rechtsanwaltskammer Karlsruhe (§ 207 BRAO).
+END:VCARD

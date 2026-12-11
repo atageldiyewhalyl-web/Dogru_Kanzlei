@@ -12,6 +12,8 @@ const Datenschutz = lazy(() => import("./pages/Datenschutz").then(module => ({ d
 const Impressum = lazy(() => import("./pages/Impressum").then(module => ({ default: module.Impressum })));
 const AboutPage = lazy(() => import("./pages/AboutPage").then(module => ({ default: module.AboutPage })));
 const NotFound = lazy(() => import("./pages/NotFound").then(module => ({ default: module.NotFound })));
+const KarteDE = lazy(() => import("./pages/Karte").then(module => ({ default: module.KarteDE })));
+const KarteTR = lazy(() => import("./pages/Karte").then(module => ({ default: module.KarteTR })));
 
 // Helper to wrap lazy components in Suspense
 const Loadable = (Component: any) => (props: any) => (
@@ -146,6 +148,10 @@ export const router = createBrowserRouter([
       { path: "legal", loader: () => redirect("/de/impressum") },
     ],
   },
+
+  // === Business card QR pages (standalone, no site navigation, noindex) ===
+  { path: "/de/karte", Component: Loadable(KarteDE) },
+  { path: "/tr/karte", Component: Loadable(KarteTR) },
 
   // === German routes ===
   {

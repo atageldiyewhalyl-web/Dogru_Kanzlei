@@ -18,11 +18,11 @@ export function Contact() {
     {
       city: "Ankara",
       country: language === "tr" ? "Türkiye" : language === "en" ? "Turkey" : "Türkei",
-      address: "Aşağı Öveçler Mahallesi 1322 Cadde 45/9\nÇankaya / Ankara, Türkiye",
+      address: "Kazım Özalp Mahallesi Reşit Galip Caddesi No: 54/8\nÇankaya / Ankara, Türkiye",
       phone: "+905332375918",
       emails: ["info@hasandogru.de"],
       hours: language === "tr" ? "Pzt–Cum: 09:00 – 18:00" : "Mo–Fr: 09:00 – 18:00",
-      mapLink: "https://www.google.com/maps/search/?api=1&query=Aşağı+Öveçler+Mahallesi+1322+Cadde+45/9+Çankaya+Ankara+Türkiye",
+      mapLink: "https://www.google.com/maps/search/?api=1&query=Kaz%C4%B1m+%C3%96zalp+Mahallesi+Re%C5%9Fit+Galip+Caddesi+No%3A54%2F8+Çankaya+Ankara+Türkiye",
     },
   ];
 

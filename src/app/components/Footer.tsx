@@ -285,7 +285,7 @@ export function Footer() {
                </div>
                <div style={{ display: "flex", alignItems: "flex-start", gap: 10 }}>
                  <MapPin size={14} color="#8B6E2A" style={{ marginTop: 4 }} />
-                 <span>Aşağı Öveçler Mahallesi 1322 Cadde 45/9, Çankaya Ankara</span>
+                 <span>Kazım Özalp Mahallesi Reşit Galip Caddesi No: 54/8, Çankaya Ankara</span>
                </div>
              </div>
            </div>

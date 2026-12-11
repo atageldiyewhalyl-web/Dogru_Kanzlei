@@ -42,6 +42,9 @@ const blogPrerenderRoutes = [
   '/de/datenschutz',
   '/tr/yasal-bilgiler',
   '/tr/gizlilik-politikasi',
+  // Business card QR targets (noindex, not in the sitemap) — must exist as HTML on Vercel.
+  '/de/karte',
+  '/tr/karte',
 ]
 
 const postBuildAdjustments: Plugin = {
